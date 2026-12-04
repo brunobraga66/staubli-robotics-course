@@ -1,0 +1,9 @@
+# Local lab files only
+.vscode/
+.idea/
+__pycache__/
+*.tmp
+*.bak
+*.log
+local-lab/
+outputs/
