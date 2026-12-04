@@ -1,0 +1,7 @@
+signal,direction,description
+Request,input,Fictional report request
+DataValid,input,Data accepted by simulated source
+Ack,output,Informational acknowledgement
+Busy,output,Informational processing state
+Complete,output,Informational report complete
+Fault,output,Informational validation failure

@@ -1,0 +1,4 @@
+recipe_id,name,cycle_seconds,target,enabled
+1,Type A,45,100,1
+2,Type B,60,80,1
+5,Type C,30,120,1

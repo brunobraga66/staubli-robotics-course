@@ -1,0 +1,4 @@
+code,description,severity
+101,Recipe invalid,WARNING
+201,Acknowledgement timeout,ERROR
+301,Position reference invalid,ERROR

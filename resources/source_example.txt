@@ -1,0 +1,7 @@
+// OFFLINE STUDY SNIPPET - illustrative VAL3 program body
+// Declare num variables nParts, nDefects, nGood in the program data first.
+begin
+  nParts = 80
+  nDefects = 5
+  nGood = nParts - nDefects
+end
